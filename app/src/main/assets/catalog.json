@@ -1,0 +1,464 @@
+{
+  "exercises": [
+    {
+      "name": "Box squat",
+      "exerciseDbId": "",
+      "steps": ["Stand just ahead of a stable box.", "Sit back softly.", "Stand tall."],
+      "muscle": "Quadriceps",
+      "gear": "Bodyweight",
+      "cue": "Stand just ahead of a stable box. Sit back softly, then stand tall.",
+      "level": "Beginner"
+    },
+    {
+      "name": "Incline push-up",
+      "exerciseDbId": "B1EVP9F",
+      "steps": ["Place hands on a stable raised surface.", "Lower your chest between your hands.", "Press away."],
+      "muscle": "Chest",
+      "gear": "Bodyweight",
+      "cue": "Place hands on a stable raised surface. Lower your chest between your hands, then press away.",
+      "level": "Beginner"
+    },
+    {
+      "name": "Band row",
+      "exerciseDbId": "",
+      "steps": ["Secure the band at chest height.", "Draw your elbows back.", "Return slowly."],
+      "muscle": "Back",
+      "gear": "Resistance band",
+      "cue": "Secure the band at chest height. Draw your elbows back and return slowly.",
+      "level": "Beginner"
+    },
+    {
+      "name": "Glute bridge",
+      "exerciseDbId": "u0cNiij",
+      "steps": ["Lie on your back with feet planted.", "Lift your hips gently.", "Lower your hips."],
+      "muscle": "Glutes",
+      "gear": "Bodyweight",
+      "cue": "Lie on your back with feet planted. Lift your hips gently, then lower.",
+      "level": "Beginner"
+    },
+    {
+      "name": "Heel raise",
+      "exerciseDbId": "bJYHBIN",
+      "steps": ["Hold a support.", "Rise onto the balls of your feet.", "Lower slowly."],
+      "muscle": "Calves",
+      "gear": "Bodyweight",
+      "cue": "Hold a support. Rise onto the balls of your feet and lower slowly.",
+      "level": "Beginner"
+    },
+    {
+      "name": "Dead bug",
+      "exerciseDbId": "iny3m5y",
+      "steps": ["Lie on your back with knees bent.", "Extend opposite arm and leg within a comfortable range."],
+      "muscle": "Abdominals",
+      "gear": "Bodyweight",
+      "cue": "Lie on your back with knees bent. Extend opposite arm and leg within a comfortable range.",
+      "level": "Beginner"
+    },
+    {
+      "name": "Hammer curl",
+      "exerciseDbId": "2NpxjC1",
+      "steps": ["Stand tall with palms facing inward.", "Bend your elbows without swinging."],
+      "muscle": "Biceps",
+      "gear": "Dumbbell",
+      "cue": "Stand tall with palms facing inward. Bend your elbows without swinging.",
+      "level": "Beginner"
+    },
+    {
+      "name": "Lateral raise",
+      "exerciseDbId": "DsgkuIt",
+      "steps": ["Start with weights at your sides.", "Lift your arms outward to a comfortable height."],
+      "muscle": "Shoulders",
+      "gear": "Dumbbell",
+      "cue": "Start with weights at your sides. Lift your arms outward to a comfortable height.",
+      "level": "Beginner"
+    },
+    {
+      "name": "Rope pressdown",
+      "exerciseDbId": "dU605di",
+      "steps": ["Keep elbows beside your ribs.", "Extend your arms.", "Return slowly."],
+      "muscle": "Triceps",
+      "gear": "Cable",
+      "cue": "Keep elbows beside your ribs. Extend your arms and return slowly.",
+      "level": "Beginner"
+    },
+    {
+      "name": "Leg curl",
+      "exerciseDbId": "Zg3XY7P",
+      "steps": ["Adjust the machine to fit.", "Bend your knees smoothly against the pad."],
+      "muscle": "Hamstrings",
+      "gear": "Resistance machine",
+      "cue": "Adjust the machine to fit. Bend your knees smoothly against the pad.",
+      "level": "Beginner"
+    },
+    {
+      "name": "Farmer carry",
+      "exerciseDbId": "",
+      "steps": ["Pick up a manageable weight.", "Walk slowly with an upright torso."],
+      "muscle": "Forearms",
+      "gear": "Kettlebell",
+      "cue": "Pick up a manageable weight. Walk slowly with an upright torso.",
+      "level": "Beginner"
+    },
+    {
+      "name": "Shoulder shrug",
+      "exerciseDbId": "NJzBsGJ",
+      "steps": ["Stand upright.", "Raise your shoulders gently.", "Lower without rolling."],
+      "muscle": "Trapezius",
+      "gear": "Dumbbell",
+      "cue": "Stand upright. Raise your shoulders gently then lower without rolling.",
+      "level": "Beginner"
+    },
+    {
+      "name": "Steady walk",
+      "exerciseDbId": "rjiM4L3",
+      "steps": ["Begin at an easy pace.", "Increase speed gradually while keeping a relaxed stride."],
+      "muscle": "Full body",
+      "gear": "Cardio equipment",
+      "cue": "Begin at an easy pace. Increase speed gradually while keeping a relaxed stride.",
+      "level": "Beginner"
+    },
+    {
+      "name": "Bench press",
+      "exerciseDbId": "EIeI8Vf",
+      "steps": ["Have a spotter ready.", "Set your feet firmly.", "Press the bar from a controlled lower position."],
+      "muscle": "Chest",
+      "gear": "Barbell",
+      "cue": "With a spotter, set feet firmly and press the bar from a controlled lower position.",
+      "level": "Intermediate"
+    },
+    {
+      "name": "Supported squat",
+      "exerciseDbId": "jFtipLl",
+      "steps": ["Ask a coach to set the safety stops.", "Bend knees and hips within your comfortable range."],
+      "muscle": "Quadriceps",
+      "gear": "Smith machine",
+      "cue": "Ask a coach to set the safety stops. Bend knees and hips within your comfortable range.",
+      "level": "Intermediate"
+    },
+    {
+      "name": "Seated row",
+      "exerciseDbId": "7I6LNUG",
+      "steps": ["Adjust the seat.", "Sit tall.", "Draw the handles toward your ribs."],
+      "muscle": "Back",
+      "gear": "Resistance machine",
+      "cue": "Adjust the seat, sit tall and draw the handles toward your ribs.",
+      "level": "Intermediate"
+    }
+  ],
+  "programs": [
+    {
+      "name": "First day at the gym",
+      "level": "Beginner",
+      "sequence": [
+        12,
+        0,
+        1
+      ],
+      "sets": 2,
+      "reps": "6–10 comfortable reps",
+      "rest": 60
+    },
+    {
+      "name": "Beginner full-body workout",
+      "level": "Beginner",
+      "sequence": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "sets": 2,
+      "reps": "6–10 comfortable reps",
+      "rest": 60
+    },
+    {
+      "name": "Three-day beginner routine",
+      "level": "Beginner",
+      "sequence": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "sets": 2,
+      "reps": "6–10 comfortable reps",
+      "rest": 60
+    },
+    {
+      "name": "Machine-based beginner routine",
+      "level": "Beginner",
+      "sequence": [
+        15,
+        9
+      ],
+      "sets": 2,
+      "reps": "6–10 comfortable reps",
+      "rest": 60
+    },
+    {
+      "name": "Beginner dumbbell routine",
+      "level": "Beginner",
+      "sequence": [
+        6,
+        7,
+        11
+      ],
+      "sets": 2,
+      "reps": "6–10 comfortable reps",
+      "rest": 60
+    },
+    {
+      "name": "Beginner mobility routine",
+      "level": "Beginner",
+      "sequence": [
+        12,
+        3,
+        4
+      ],
+      "sets": 2,
+      "reps": "6–10 comfortable reps",
+      "rest": 60
+    },
+    {
+      "name": "Push-pull-legs",
+      "level": "Intermediate",
+      "sequence": [
+        1,
+        2,
+        0
+      ],
+      "sets": 3,
+      "reps": "6–10 comfortable reps",
+      "rest": 90
+    },
+    {
+      "name": "Upper-lower split",
+      "level": "Intermediate",
+      "sequence": [
+        15,
+        0,
+        9
+      ],
+      "sets": 3,
+      "reps": "6–10 comfortable reps",
+      "rest": 90
+    },
+    {
+      "name": "Four-day hypertrophy routine",
+      "level": "Intermediate",
+      "sequence": [
+        13,
+        15,
+        7
+      ],
+      "sets": 3,
+      "reps": "6–10 comfortable reps",
+      "rest": 90
+    },
+    {
+      "name": "Five-day muscle-building routine",
+      "level": "Intermediate",
+      "sequence": [
+        13,
+        6,
+        0,
+        2
+      ],
+      "sets": 3,
+      "reps": "6–10 comfortable reps",
+      "rest": 90
+    },
+    {
+      "name": "Advanced hypertrophy split",
+      "level": "Advanced",
+      "sequence": [
+        13,
+        15,
+        9,
+        7
+      ],
+      "sets": 3,
+      "reps": "6–10 comfortable reps",
+      "rest": 90
+    },
+    {
+      "name": "Strength-focused routine",
+      "level": "Advanced",
+      "sequence": [
+        13,
+        14,
+        15
+      ],
+      "sets": 3,
+      "reps": "6–10 comfortable reps",
+      "rest": 90
+    },
+    {
+      "name": "Six-day training split",
+      "level": "Advanced",
+      "sequence": [
+        14,
+        9,
+        13,
+        15
+      ],
+      "sets": 3,
+      "reps": "6–10 comfortable reps",
+      "rest": 90
+    },
+    {
+      "name": "General fitness",
+      "level": "Mixed levels",
+      "sequence": [
+        12,
+        0,
+        2
+      ],
+      "sets": 3,
+      "reps": "6–10 comfortable reps",
+      "rest": 90
+    },
+    {
+      "name": "Muscle building",
+      "level": "Mixed levels",
+      "sequence": [
+        13,
+        9,
+        15
+      ],
+      "sets": 3,
+      "reps": "6–10 comfortable reps",
+      "rest": 90
+    },
+    {
+      "name": "Fat-loss support",
+      "level": "Mixed levels",
+      "sequence": [
+        12,
+        0,
+        3
+      ],
+      "sets": 3,
+      "reps": "6–10 comfortable reps",
+      "rest": 90
+    },
+    {
+      "name": "Strength development",
+      "level": "Mixed levels",
+      "sequence": [
+        14,
+        13,
+        2
+      ],
+      "sets": 3,
+      "reps": "6–10 comfortable reps",
+      "rest": 90
+    },
+    {
+      "name": "Endurance",
+      "level": "Mixed levels",
+      "sequence": [
+        12,
+        10,
+        4
+      ],
+      "sets": 3,
+      "reps": "6–10 comfortable reps",
+      "rest": 90
+    },
+    {
+      "name": "Mobility",
+      "level": "Mixed levels",
+      "sequence": [
+        12,
+        3,
+        5
+      ],
+      "sets": 3,
+      "reps": "6–10 comfortable reps",
+      "rest": 90
+    },
+    {
+      "name": "Chest day",
+      "level": "Mixed levels",
+      "sequence": [
+        1,
+        13
+      ],
+      "sets": 3,
+      "reps": "6–10 comfortable reps",
+      "rest": 90
+    },
+    {
+      "name": "Back day",
+      "level": "Mixed levels",
+      "sequence": [
+        2,
+        15
+      ],
+      "sets": 3,
+      "reps": "6–10 comfortable reps",
+      "rest": 90
+    },
+    {
+      "name": "Shoulder day",
+      "level": "Mixed levels",
+      "sequence": [
+        7,
+        11
+      ],
+      "sets": 3,
+      "reps": "6–10 comfortable reps",
+      "rest": 90
+    },
+    {
+      "name": "Arm day",
+      "level": "Mixed levels",
+      "sequence": [
+        6,
+        8
+      ],
+      "sets": 3,
+      "reps": "6–10 comfortable reps",
+      "rest": 90
+    },
+    {
+      "name": "Leg day",
+      "level": "Mixed levels",
+      "sequence": [
+        0,
+        9,
+        4
+      ],
+      "sets": 3,
+      "reps": "6–10 comfortable reps",
+      "rest": 90
+    },
+    {
+      "name": "Core workout",
+      "level": "Mixed levels",
+      "sequence": [
+        5,
+        3
+      ],
+      "sets": 3,
+      "reps": "6–10 comfortable reps",
+      "rest": 90
+    }
+  ],
+  "tips": {
+    "Gym etiquette": "Wipe down shared equipment and return weights to their racks.",
+    "Technique": "Practice the movement slowly before adding resistance.",
+    "Warm-up": "Start easy and build toward the movements in your session.",
+    "Cool-down": "Gradually reduce your pace and let your breathing settle.",
+    "Recovery": "Leave time between demanding sessions for rest.",
+    "Hydration": "Keep water nearby and take drink breaks.",
+    "Nutrition": "Choose varied meals with vegetables, grains and protein foods.",
+    "Muscle building": "Repeat manageable sessions consistently and track your progress.",
+    "Weight management": "Choose sustainable activity and eating habits.",
+    "Fitness myths": "Soreness alone does not measure a session’s effectiveness.",
+    "Injury prevention": "Stop a movement if it causes sharp pain.",
+    "Progressive overload": "Increase one training variable at a time.",
+    "New to the gym?": "Ask the floor trainer to demonstrate unfamiliar equipment."
+  }
+}
